@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distributed Autocomplete System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Typeahead Search Bar</h1>
+        <div class="search-wrapper">
+            <input type="text" id="search-input" placeholder="Start typing (e.g., 'apple', 'boot')..." autocomplete="off">
+            <div id="suggestions-box" class="suggestions-dropdown hidden"></div>
+        </div>
+        <div id="trending-section" class="trending-panel">
+            <h3>📈 Trending Now</h3>
+            <ul id="trending-list">
+                <li style="color: #5f6368; font-size: 13px;">No trends yet. Search for something!</li>
+            </ul>
+        </div>
+        
+        <div class="metrics-panel">
+            <h3>Telemetry Logs</h3>
+            <p>Data Source: <span id="metric-source">-</span></p>
+            <p>Target Cache Partition Node: <span id="metric-node">-</span></p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
