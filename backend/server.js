@@ -32,7 +32,7 @@ const DECAY_INTERVAL = 30000;       // Decay trending scores every 30s
 const CACHE_TTL = 15;               // CACHE INVALIDATION: Stale after 15 seconds
 
 // 1. GET Suggestions (Cache layer with Consistent Hashing)
-app.get('/suggest', async (req, res) => {
+// app.get('/suggest', async (req, res) => {
     const queryPrefix = req.query.q;
     if (!queryPrefix) return res.json([]);
 
